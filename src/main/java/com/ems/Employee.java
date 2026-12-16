@@ -7,8 +7,8 @@ package com.ems;
 public class Employee {
 
     public static final double HIGH_SALARY_THRESHOLD = 100_000.0;
-    public static final double STANDARD_BONUS_RATE = 0.05; // was 0.10 public static final double HIGH_BONUS_RATE =
-                                                           // 0.15;
+    public static final double STANDARD_BONUS_RATE = 0.10;
+    public static final double HIGH_BONUS_RATE = 0.15;
 
     private String name;
     private double monthlySalary;
